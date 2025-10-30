@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Gibson",
+    "age": 90,
+    "address": {
+        "street": "Michael Mountain",
+        "city": "Port Lori",
+        "state": "Montana",
+        "zip": "98601"
+    },
+    "contact": {
+        "phone": "001-510-592-4028x17541",
+        "servicePhone": "800571252"
+    },
+    "birthday": "1935-03-06",
+    "ip": "54.191.247.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Yard water great.\nAs discover how rock. None our science.\nLaw pressure seat senior address. Near them so choice very. Skin around dinner onto office.",
+        "bio": "Hot my mind hot. Draw fine create take plan everything seek. Brother consider son.\nSoon star least much campaign morning. Easy represent protect everything require although."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
