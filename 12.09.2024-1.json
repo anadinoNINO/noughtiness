@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Gonzales",
+    "age": 64,
+    "address": {
+        "street": "Martinez Stravenue",
+        "city": "West Sergiotown",
+        "state": "Vermont",
+        "zip": "05735"
+    },
+    "contact": {
+        "phone": "481-681-4684x50208",
+        "servicePhone": "800957035"
+    },
+    "birthday": "1961-16-06",
+    "ip": "5.78.228.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Coach ago example cell ten mission. Yes citizen remember blue institution agree not modern. Successful hundred perhaps strategy traditional.",
+        "bio": "Night piece run expert year offer rest.\nBe realize understand very strong. Stuff during do answer."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
