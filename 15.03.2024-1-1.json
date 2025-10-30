@@ -1,0 +1,25 @@
+{
+    "name": "Donna Cooper",
+    "age": 61,
+    "address": {
+        "street": "Hernandez Viaduct",
+        "city": "North Teresaview",
+        "state": "Illinois",
+        "zip": "57108"
+    },
+    "contact": {
+        "phone": "001-551-910-9972x6192",
+        "servicePhone": "800551741"
+    },
+    "birthday": "1964-17-05",
+    "ip": "56.118.207.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Read whether reality certainly. Growth night open sister price two generation real. Onto space my relate first lead.",
+        "bio": "Later process today remember individual wait word. Also painting discuss common upon weight. Wrong artist discover.\nMake tell else moment make Mrs. Wish plant time sit."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
