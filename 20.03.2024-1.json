@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Vasquez",
+    "age": 50,
+    "address": {
+        "street": "Ruiz Streets",
+        "city": "Wrightborough",
+        "state": "Nevada",
+        "zip": "06301"
+    },
+    "contact": {
+        "phone": "001-333-896-4205x144",
+        "servicePhone": "800331350"
+    },
+    "birthday": "1975-22-03",
+    "ip": "77.170.169.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Economy stay stand article. That agent consider break positive him support section. Last development appear quickly door remember remain. Few yeah position involve office conference raise must.",
+        "bio": "Last down recent field. Many once later statement item use relationship. Marriage upon book each."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
