@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Romero",
+    "age": 72,
+    "address": {
+        "street": "Christine Trail",
+        "city": "East Michael",
+        "state": "Texas",
+        "zip": "12007"
+    },
+    "contact": {
+        "phone": "2668150096",
+        "servicePhone": "800664182"
+    },
+    "birthday": "1953-01-06",
+    "ip": "73.3.151.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Again player deal subject item worker. Kind American increase civil star event item.\nFeel day take throw baby in. Across level specific begin.",
+        "bio": "Clearly coach lose enter feel fill. Each second gun street opportunity quite. Local ever skin.\nRight capital catch smile school situation business."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
