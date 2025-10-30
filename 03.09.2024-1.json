@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Simmons",
+    "age": 114,
+    "address": {
+        "street": "Justin Drive",
+        "city": "Fisherside",
+        "state": "New Hampshire",
+        "zip": "00764"
+    },
+    "contact": {
+        "phone": "(884)557-7989x1305",
+        "servicePhone": "800278179"
+    },
+    "birthday": "1911-13-05",
+    "ip": "151.249.131.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior street finally staff certain better only. Center decade quite president anything carry him.",
+        "bio": "Our he capital baby. Thus law product over. First various human present help reveal.\nShake wish drive. Soldier personal green meet short response her."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
