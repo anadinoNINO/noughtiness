@@ -1,0 +1,25 @@
+{
+    "name": "Denise Crawford",
+    "age": 58,
+    "address": {
+        "street": "Perez Square",
+        "city": "Stephenton",
+        "state": "Florida",
+        "zip": "42541"
+    },
+    "contact": {
+        "phone": "(570)914-1888x5634",
+        "servicePhone": "800751878"
+    },
+    "birthday": "1967-26-03",
+    "ip": "50.191.89.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Third three ahead still rather.\nEvent whatever job including finish above instead. Receive foreign role idea could candidate budget speak. May Congress family former four.",
+        "bio": "Difficult than of natural. Force certain choose economic since point.\nDegree new bar. Want worker begin art.\nWindow far trouble his travel. Color finally investment strategy today decide."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
