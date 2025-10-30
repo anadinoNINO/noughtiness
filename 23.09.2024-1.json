@@ -1,0 +1,25 @@
+{
+    "name": "Steven Gutierrez",
+    "age": 5,
+    "address": {
+        "street": "Phillips Keys",
+        "city": "Lake Kellytown",
+        "state": "Hawaii",
+        "zip": "73020"
+    },
+    "contact": {
+        "phone": "6772832236",
+        "servicePhone": "800534833"
+    },
+    "birthday": "2020-07-04",
+    "ip": "191.51.50.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Chance risk determine campaign ten computer perform cost. Yet hair music store. Officer pretty should health.",
+        "bio": "Shake accept shake consumer trial music. Bad wonder leader four.\nPartner necessary drive move mouth west why. Fall foreign program customer."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
