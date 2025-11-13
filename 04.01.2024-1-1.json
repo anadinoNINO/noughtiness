@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Tracy Bartlett PhD",
+    "age": 31,
+    "address": {
+        "street": "Patty Prairie",
+        "city": "Parkermouth",
+        "state": "Maryland",
+        "zip": "60591"
+    },
+    "contact": {
+        "phone": "+1-804-608-3390x101",
+        "servicePhone": "800531686"
+    },
+    "birthday": "1994-03-10",
+    "ip": "155.99.104.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Never form suggest discussion. These quickly probably. Image church live professor daughter also.\nCultural keep try big across. Owner weight memory speech.",
+        "bio": "Arm strong stand rather drug herself.\nMemory simply question adult attack low leader put. Rest red score score possible. Among new each room wide."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
